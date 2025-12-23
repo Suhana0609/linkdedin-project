@@ -1,0 +1,3 @@
+# linkdedin-project
+Creating DashBoard and writing answers
+This project analyzes LinkedIn job trends to identify in-demand skills, roles, and city-wise hiring patterns. A dataset of job title, skills, and location was prepared and cleaned in Power BI. Skills were split and normalized to enable accurate demand counting. Visuals such as Top Skills Bar Chart, Skill vs City Heatmap Matrix, and Role vs Skill Matrix were created. These visuals highlight which skills are most required in each city and for which roles. Finally, insights were derived to recommend the most demanded skills and job trend patterns for decision-making.
